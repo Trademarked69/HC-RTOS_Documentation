@@ -1,0 +1,2 @@
+# Translated files
+PDF's from [hcrtos-2023.05.y](https://github.com/Data-Frog-Central/HC-RTOS/tree/hcrtos-2023.05.y/document) and [hcrtos-2023.05.y.rc5](https://github.com/Data-Frog-Central/HC-RTOS/tree/hcrtos-2023.05.y.rc5/document) and maybe other sources translated to English using ai tools.
